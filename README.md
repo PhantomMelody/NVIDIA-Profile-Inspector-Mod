@@ -28,4 +28,4 @@ Whether you want to squeeze out maximum performance, reduce input lag, or force 
 Get the latest version, check changelogs, and download pre-compiled binaries from the official release page:
 
 👉 **[Download NVIDIA-Profile-Inspector-Mod Releases](../../releases)**
-                    
+                     
